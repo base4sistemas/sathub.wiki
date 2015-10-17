@@ -2,6 +2,11 @@ Há um branch ``endpoints`` cujo objetivo é permitir a exposição de mais de u
 
 Desafortunadamente, os fabricantes dos equipamentos SAT não projetaram as bibliotecas para que fossem capazes de lidar com mais de um equipamento SAT. Embora tenha obtido resposta formal de apenas um fabricante, os fabricantes de outros equipamentos não consideraram, em princípio, esta possibilidade, o que se deduz pela leitura dos seus manuais.
 
+.. image:: https://github.com/base4sistemas/sathub/blob/endpoints/docs/_static/screenshots/20151017/endpoints-essay_consultarsat.png
+    :width: 100%
+    :align: center
+    :alt: Função "Consultar SAT" em um cenário com dois endpoints configurados
+
 Ressalvas
 ---------
 
